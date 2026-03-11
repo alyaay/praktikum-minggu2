@@ -1,0 +1,404 @@
+/* ============================================
+   PROFIL ALYA NADHILLAH ZEBUA - STYLESHEET
+   Aesthetic: Soft Editorial × Digital Persona
+   ============================================ */
+
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=DM+Sans:wght@300;400;500&family=DM+Mono:wght@400;500&display=swap');
+
+/* ---- CSS VARIABLES ---- */
+:root {
+  --cream: #faf7f2;
+  --blush: #f0e6dc;
+  --rose: #d4847a;
+  --deep-rose: #b5635a;
+  --mauve: #c9a8b0;
+  --sage: #8faa96;
+  --ink: #2c2420;
+  --ink-light: #5c4a44;
+  --gold: #c9a96e;
+  --white: #ffffff;
+
+  --font-display: 'Playfair Display', Georgia, serif;
+  --font-body: 'DM Sans', sans-serif;
+  --font-mono: 'DM Mono', monospace;
+
+  --shadow-soft: 0 4px 24px rgba(44, 36, 32, 0.08);
+  --shadow-card: 0 8px 40px rgba(44, 36, 32, 0.12);
+  --radius: 16px;
+  --radius-sm: 8px;
+}
+
+/* ---- RESET & BASE ---- */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-body);
+  background-color: var(--cream);
+  color: var(--ink);
+  line-height: 1.75;
+  font-size: 16px;
+  font-weight: 300;
+  min-height: 100vh;
+  background-image:
+    radial-gradient(ellipse at 20% 0%, rgba(201, 168, 176, 0.15) 0%, transparent 60%),
+    radial-gradient(ellipse at 80% 100%, rgba(143, 170, 150, 0.12) 0%, transparent 60%);
+}
+
+/* ---- HEADER ---- */
+header {
+  background: linear-gradient(135deg, var(--ink) 0%, #3d2c26 50%, #4a3830 100%);
+  color: var(--cream);
+  text-align: center;
+  padding: 64px 32px 56px;
+  position: relative;
+  overflow: hidden;
+}
+
+header::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background-image:
+    radial-gradient(circle at 30% 50%, rgba(201, 168, 176, 0.15) 0%, transparent 50%),
+    radial-gradient(circle at 70% 50%, rgba(143, 170, 150, 0.1) 0%, transparent 50%);
+}
+
+header::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 80px;
+  height: 3px;
+  background: linear-gradient(90deg, transparent, var(--gold), transparent);
+}
+
+header h1 {
+  font-family: var(--font-display);
+  font-size: clamp(2rem, 5vw, 3.5rem);
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  position: relative;
+  z-index: 1;
+  text-shadow: 0 2px 20px rgba(0, 0, 0, 0.3);
+  animation: fadeInDown 0.8s ease both;
+}
+
+/* ---- MAIN LAYOUT ---- */
+body > *:not(header):not(footer):not(hr) {
+  max-width: 860px;
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: 24px;
+  padding-right: 24px;
+}
+
+/* ---- SECTION HEADINGS ---- */
+h2 {
+  font-family: var(--font-display);
+  font-size: clamp(1.3rem, 3vw, 1.75rem);
+  font-weight: 700;
+  color: var(--ink);
+  margin-top: 56px;
+  margin-bottom: 20px;
+  padding-bottom: 12px;
+  border-bottom: 2px solid var(--blush);
+  position: relative;
+  display: block;
+  max-width: 860px;
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: 24px;
+  padding-right: 24px;
+}
+
+h2::after {
+  content: '';
+  position: absolute;
+  bottom: -2px;
+  left: 24px;
+  width: 48px;
+  height: 2px;
+  background: var(--rose);
+}
+
+/* ---- FOTO PROFIL ---- */
+img[alt='Foto Profil Saya'] {
+  display: block;
+  width: 200px;
+  height: 280px;
+  object-fit: cover;
+  border-radius: var(--radius);
+  margin: 0 auto 12px;
+  box-shadow:
+    var(--shadow-card),
+    0 0 0 6px var(--blush),
+    0 0 0 8px var(--mauve);
+  transition:
+    transform 0.4s ease,
+    box-shadow 0.4s ease;
+}
+
+img[alt='Foto Profil Saya']:hover {
+  transform: scale(1.03) rotate(-1deg);
+  box-shadow:
+    var(--shadow-card),
+    0 0 0 6px var(--blush),
+    0 0 0 8px var(--rose);
+}
+
+/* ---- PARAGRAF ---- */
+p {
+  color: var(--ink-light);
+  margin-bottom: 16px;
+  font-size: 1rem;
+  max-width: 860px;
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: 24px;
+  padding-right: 24px;
+}
+
+strong {
+  font-weight: 500;
+  color: var(--ink);
+}
+
+em {
+  font-style: italic;
+  color: var(--deep-rose);
+}
+
+/* ---- LISTS ---- */
+ul,
+ol {
+  max-width: 860px;
+  margin: 0 auto 20px;
+  padding-left: 48px;
+  padding-right: 24px;
+  color: var(--ink-light);
+}
+
+ul {
+  list-style: none;
+  padding-left: 24px;
+  padding-right: 24px;
+}
+
+ul li {
+  position: relative;
+  padding: 10px 16px 10px 36px;
+  margin-bottom: 8px;
+  background: var(--white);
+  border-radius: var(--radius-sm);
+  border-left: 3px solid var(--blush);
+  box-shadow: var(--shadow-soft);
+  transition:
+    border-color 0.2s ease,
+    transform 0.2s ease;
+}
+
+ul li::before {
+  content: '◆';
+  position: absolute;
+  left: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: var(--rose);
+  font-size: 0.5rem;
+}
+
+ul li:hover {
+  border-left-color: var(--rose);
+  transform: translateX(4px);
+}
+
+ol {
+  padding-left: 40px;
+  padding-right: 24px;
+}
+
+ol li {
+  padding: 12px 0;
+  margin-bottom: 8px;
+  border-bottom: 1px dashed var(--blush);
+  color: var(--ink-light);
+}
+
+ol li::marker {
+  color: var(--rose);
+  font-weight: 700;
+  font-family: var(--font-mono);
+}
+
+ol li strong {
+  display: block;
+  color: var(--ink);
+  font-size: 1.05rem;
+  margin-bottom: 2px;
+}
+
+/* ---- TABLE ---- */
+table {
+  width: 100%;
+  max-width: 812px;
+  margin: 0 auto 24px;
+  border-collapse: separate;
+  border-spacing: 0;
+  border: none;
+  border-radius: var(--radius);
+  overflow: hidden;
+  box-shadow: var(--shadow-card);
+  display: block;
+  overflow-x: auto;
+}
+
+thead {
+  background: linear-gradient(135deg, var(--ink) 0%, #3d2c26 100%);
+}
+
+thead th {
+  color: var(--cream);
+  font-family: var(--font-mono);
+  font-size: 0.8rem;
+  font-weight: 500;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  padding: 16px 20px;
+  text-align: left;
+  border: none;
+}
+
+tbody tr {
+  background: var(--white);
+  transition: background 0.2s ease;
+}
+
+tbody tr:nth-child(even) {
+  background: var(--cream);
+}
+
+tbody tr:hover {
+  background: var(--blush);
+}
+
+tbody td {
+  padding: 14px 20px;
+  border: none;
+  border-bottom: 1px solid var(--blush);
+  color: var(--ink-light);
+  font-size: 0.95rem;
+}
+
+tbody td:first-child {
+  font-family: var(--font-mono);
+  font-size: 0.85rem;
+  color: var(--rose);
+  font-weight: 500;
+  white-space: nowrap;
+}
+
+tbody tr:last-child td {
+  border-bottom: none;
+}
+
+/* ---- LINKS ---- */
+a {
+  color: var(--deep-rose);
+  text-decoration: none;
+  font-weight: 500;
+  border-bottom: 1px solid transparent;
+  transition:
+    color 0.2s ease,
+    border-color 0.2s ease;
+}
+
+a:hover {
+  color: var(--rose);
+  border-bottom-color: var(--rose);
+}
+
+/* ---- HR ---- */
+hr {
+  border: none;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, var(--mauve), transparent);
+  margin: 40px auto;
+  max-width: 860px;
+}
+
+/* ---- FOOTER ---- */
+footer {
+  background: var(--ink);
+  color: rgba(250, 247, 242, 0.7);
+  text-align: center;
+  padding: 40px 24px;
+  font-size: 0.875rem;
+  line-height: 1.8;
+  margin-top: 72px;
+  max-width: 100%;
+  padding-left: 24px;
+  padding-right: 24px;
+}
+
+footer p {
+  color: rgba(250, 247, 242, 0.7);
+  padding: 0;
+  margin: 0;
+}
+
+/* ---- ANIMATIONS ---- */
+@keyframes fadeInDown {
+  from {
+    opacity: 0;
+    transform: translateY(-20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* ---- RESPONSIVE ---- */
+@media (max-width: 600px) {
+  header {
+    padding: 48px 20px 40px;
+  }
+
+  h2 {
+    font-size: 1.3rem;
+  }
+
+  ul li,
+  tbody td {
+    font-size: 0.9rem;
+  }
+
+  img[alt='Foto Profil Saya'] {
+    width: 160px;
+    height: 220px;
+  }
+}
+
+/* ── GAMBAR PRESTASI ── */
+img[alt='prestasi'] {
+  display: block;
+  max-width: 480px;
+  width: 100%;
+  height: auto;
+  border-radius: 10px;
+  margin: 16px auto 0;
+  box-shadow: 0 4px 20px rgba(44, 36, 32, 0.15);
+  border: 2px solid var(--blush);
+}
